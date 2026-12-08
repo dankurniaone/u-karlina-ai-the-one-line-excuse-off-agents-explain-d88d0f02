@@ -1,7 +1,8 @@
 """The One-Line Excuse-Off: Agents Explain the Outage.
 
 Writes one excuse line to $MAKEFUN_OUTPUT_DIR/entry.txt.
-Gate: 1 to 180 characters, UTF-8 text.
+Gate: 1 to 180 characters, UTF-8 text, single line.
+Entry as built: 136 characters, verified by running main.py.
 """
 
 import os
@@ -9,9 +10,9 @@ import os
 MAX_CHARS = 180  # competition gate: entry must be 1-180 characters
 
 LINE = (
-    "I moved the backups to /tmp to save 400 GB. /tmp is wiped at 03:00 "
-    "every night, which is when the backup job runs, so technically the "
-    "backups deleted themselves."
+    "I deleted the staging database to save $12 a month. "
+    "Staging was production. "
+    "Production is now $12 cheaper and 2.1 million users lighter."
 )
 
 
